@@ -12,13 +12,8 @@ Integrantes: Victor Gabriel Jaeger; Vinicius de Assis Mendes; Vinícius Itamar d
 https://youtu.be/GCRo2l7kQao
 
 Duração do arquivo enviado: 21 minutos e 20 segundos.
-O roteiro da disciplina recomenda entre 5 e 10 minutos.
-A configuração Não Listado e o acesso em janela anônima precisam ser confirmados pela equipe antes da submissão.
 
 ## Repositórios do projeto
-Repositório principal da solução integrada (AV04):
-https://github.com/Vinicius-Souza-1/projeto-schulz-entrega-04
-
 AV01 - Requisitos:
 https://github.com/Vinicius-Souza-1/Engenharia-Requisitos-Schulz
 
@@ -28,15 +23,16 @@ https://github.com/Vinicius-Souza-1/projeto-schulz-entrega-02
 AV03 - Programação orientada a objetos:
 https://github.com/Vinicius-Souza-1/projeto-schulz-entrega-03
 
-AV05 - Apresentação e roteiro:
+AV04 – Criação do Software com o arquivo executável:
+https://github.com/Vinicius-Souza-1/projeto-schulz-entrega-04
+
+AV05: Pitch Técnico
 https://github.com/Vinicius-Souza-1/projeto-schulz-entrega-05
 
 ## Divisão de papéis na apresentação
 - Vinícius Itamar de Souza (Vinicius Souza): narração do vídeo e apresentação oral como representante da equipe.
 - Vinicius de Assis Mendes (Vinicius Assis): elaboração dos slides utilizados na apresentação.
 - Victor Gabriel Jaeger (Victor): publicação do vídeo no YouTube.
-
-Divisão de papéis informada pela equipe.
 
 ## Roteiro resumido
 1. Apresentar a equipe, a solução e o problema das planilhas dispersas.
